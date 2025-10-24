@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BANCO_DE_MOVS",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BANCO_DE_MOVS",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
